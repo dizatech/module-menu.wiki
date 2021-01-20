@@ -10,11 +10,11 @@ previous releases :
 
 [version 1.0.3](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-103)
 
-[version 1.0.3](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-102)
+[version 1.0.2](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-102)
 
-[version 1.0.3](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-101)
+[version 1.0.1](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-101)
 
-[version 1.0.3](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-100)
+[version 1.0.0](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-100)
 
 ## version 1.0.0
 Initial release, base structure :
