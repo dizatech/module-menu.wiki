@@ -2,11 +2,15 @@ This page provides the change log on new version release :
 
 Latest release : 
 
-[version 1.0.4](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-104)
+[version 1.0.6](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-106)
 
 ***
 
 previous releases :
+
+[version 1.0.5](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-105)
+
+[version 1.0.4](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-104)
 
 [version 1.0.3](https://github.com/dizatech/module-menu/wiki/ChangeLog#version-103)
 
@@ -38,5 +42,11 @@ Initial release, base structure :
 ## version 1.0.4
 * Separated module menus handler (type 'modules') and menu manager (type 'manager') tags
 * Added default type to x-module-menu tag (default is 'manager')
+
+## version 1.0.5
+* Added vendor publish blades (now developer can change blades)
+
+## version 1.0.6
+* (BUG FIX) Fixed menus expand bug on menus child opening
 
 ***
